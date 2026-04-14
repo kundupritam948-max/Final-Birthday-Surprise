@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="bg-decor"></div>
+
+  <main id="app">
+    <section class="scene active" id="scene-0" data-scene="0">
+      <div class="center-card intro-card">
+        <div class="gift-box" aria-label="Gift box">
+          <div class="gift-lid"></div>
+          <div class="gift-body"></div>
+          <div class="gift-ribbon-vert"></div>
+          <div class="gift-ribbon-horz"></div>
+          <div class="gift-bow left"></div>
+          <div class="gift-bow right"></div>
+        </div>
+        <h1 class="title">A Small Surprise For You</h1>
+        <p class="tap-hint">Tap anywhere to continue</p>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-1" data-scene="1">
+      <div class="center-card">
+        <h2 class="title">Are You Ready?</h2>
+        <p class="subtitle">Click on the green button to start countdown</p>
+        <button id="start-countdown" class="btn yes">Start Countdown</button>
+        <div id="countdown" class="countdown"></div>
+        <div id="burst-message" class="hidden">
+          <h3 class="hero-text">Happy Birthday Maaaaammmmm</h3>
+          <p class="emoji-line">🥳 🎊 🎉 🎂 💝 💖 ❤️</p>
+          <p class="tap-hint">Tap anywhere to see the next message</p>
+        </div>
+      </div>
+      <div id="confetti-zone"></div>
+    </section>
+
+    <section class="scene" id="scene-2" data-scene="2">
+      <div class="center-card narrow">
+        <h2 class="title">Are you really excited to see it?</h2>
+        <div id="scene2-controls">
+          <button id="floating-yes" class="btn yes floating">Yes</button>
+          <button id="fixed-no" class="btn no fixed-bottom">No</button>
+        </div>
+
+        <div id="please-state" class="hidden">
+          <p class="big-emoji">💔</p>
+          <h3 class="title small">Please say Yes</h3>
+          <div id="please-cloud"></div>
+          <button id="rescue-yes" class="btn yes giant-bottom">YES</button>
+        </div>
+
+        <div id="long-message" class="hidden slide-down">
+          <p>
+            Happy Birthday Maaaammmm🎂🎈🌹🩷💗 Wishing you a very very very Happy Birthday... I really pray that all your wishes and dreams come true🤞😇 Hopefully in past years we shared a precious bond and friendship and pray that this bond never gets faded and I have full faith on you that you will never let it happened🧿❤️‍🩹Trust me every moment I spend with you feels like something that I have never feel with anyone🫂💖✨ Truly you are the bestest for me, my tag less friend🤭😚🍫 Promise me Priyanki you will keep the friendship tightly tying in trust and faith♥️🫂 Stay healthy, blessed and lovely all the time😇🧿🤞 Again Happy Birthday✨❤️👻
+          </p>
+          <p class="tap-hint">Tap anywhere for next page</p>
+        </div>
+      </div>
+      <div class="emojify" aria-hidden="true">💖 🎀 🌸 💫 💝 🌷</div>
+    </section>
+
+    <section class="scene" id="scene-3" data-scene="3">
+      <div class="center-card">
+        <h2 class="title">Are you feeling something special?</h2>
+        <div class="choice-row">
+          <button id="special-no" class="btn no tiny">No</button>
+          <button id="special-yes" class="btn yes grow">Yes</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-4" data-scene="4">
+      <div class="center-card wider">
+        <h2 class="title">Let's turn a look in my gallery</h2>
+        <p id="gallery-tap-hint" class="tap-hint">Tap anywhere to continue</p>
+        <div id="gallery-stage" class="hidden">
+          <div id="heart-photo-wrap"></div>
+          <div id="new-photo-pop" class="hidden"></div>
+          <div id="nazar-zone"></div>
+          <p class="tap-hint">Tap anywhere to continue</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-5" data-scene="5">
+      <div class="center-card wider">
+        <h2 class="title">I really want to keep this bond for the entire life<br />Do you feel the same?</h2>
+        <div id="bond-buttons" class="bottom-choice">
+          <button id="bond-no" class="btn no tiny">No</button>
+          <button id="bond-yes" class="btn yes big">Yes</button>
+        </div>
+
+        <div id="bond-no-state" class="hidden">
+          <p id="bond-face" class="big-emoji">😔</p>
+          <p id="love-msg" class="hero-text hidden">I LOVE YOU</p>
+          <div id="spawn-yes-layer"></div>
+          <p id="glossy-congrats" class="hidden glossy">Congratulations🎉</p>
+          <p class="tap-hint">Tap anywhere to continue</p>
+        </div>
+
+        <div id="bond-yes-state" class="hidden">
+          <h3 class="hero-text">Yeahh</h3>
+          <div id="falling-celebration"></div>
+          <p class="tap-hint">Tap anywhere to continue</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" id="scene-6" data-scene="6">
+      <div class="center-card">
+        <h2 id="final-text" class="title">Again Happy Birthday</h2>
+        <p class="tap-hint">Tap to continue</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
